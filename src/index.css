@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --color-ink: #0a0f1a;
+  --color-ink-2: #0f1626;
+  --color-panel: #131b2e;
+  --color-panel-2: #182238;
+  --color-line: #24304a;
+  --color-mist: #7c8aa8;
+  --color-fog: #b7c1d6;
+  --color-signal: #2dd9c4;
+  --color-signal-dim: #1a5f57;
+  --color-risk: #ff6b5e;
+  --color-risk-dim: #6b2c26;
+  --color-amber: #f5a84e;
+  --font-display: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-fog);
+  font-family: var(--font-display);
+}
+
+.font-mono-data {
+  font-family: var(--font-mono);
+}
+
+.signal-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 22px;
+}
+.signal-bars span {
+  width: 5px;
+  border-radius: 1px;
+  background: var(--color-line);
+  transition: background-color 300ms ease, transform 300ms ease;
+}
+.signal-bars span:nth-child(1) { height: 25%; }
+.signal-bars span:nth-child(2) { height: 50%; }
+.signal-bars span:nth-child(3) { height: 75%; }
+.signal-bars span:nth-child(4) { height: 100%; }
